@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Cell-level calibration of conformal prediction intervals for battery capacity-fade forecasting"
+version: 1.0.0
+date-released: 2026-11-24
+license: MIT
+authors:
+  - family-names: Habib
+    given-names: Haidar Abdulwahhab
+    affiliation: "University of Kufa"
+    email: haidar.habeeb@uokufa.edu.iq

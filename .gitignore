@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/
+raw/
+*.parquet
+nasa/
+calce/
+cycles_*.csv
+nasa_*.csv
+res*/
+fig/
