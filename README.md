@@ -29,7 +29,19 @@ pip install -r requirements.txt
 4. `DS=nasa python analysis.py nasa_clean.csv res_nasa`
 5. `DS=nasa python conformal_new.py nasa_clean.csv res_nasa`
 
-**Figures:** `mkdir fig; python figs.py; python figs_nasa.py; python figs_conf.py`
+**Figures:** `mkdir fig; python figs.py; python figs_nasa.py; python figs_conf.py` (saved at 300 dpi)
+
+Figure files and their numbers in the manuscript:
+
+| File in `figures/` | Script output | Manuscript |
+|---|---|---|
+| `fig1.png` | `fig/fig1.png` (`figs.py`) | Figure 1 |
+| `fig2.png` | `fig/fig2.png` (`figs.py`) | not used in the final manuscript (same numbers as Table 3) |
+| `fig3.png` | `fig/fig3.png` (`figs.py`) | Figure 2 |
+| `fig4.png` | `fig/fig4.png` (`figs.py`) | Figure 3 |
+| `fig5.png` | `fig/fig5.png` (`figs.py`) | Figure 4 |
+| `fig6.png` | `fig/fig6.png` (`figs_nasa.py`) | Figure 5 |
+| `fig7.png` | `fig/fig7_conformal_fix.png` (`figs_conf.py`) | Figure 6 |
 
 The NASA pipeline from `nasa_clean.csv` was re-run in a clean directory on 24 November 2026 and reproduced `results/nasa/summary.json` and `results/nasa/conformal_new.json` exactly. The CALCE pipeline uses the same code but was not re-run in a clean directory.
 
